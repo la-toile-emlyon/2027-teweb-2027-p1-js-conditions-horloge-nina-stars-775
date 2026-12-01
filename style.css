@@ -15,29 +15,37 @@ body {
 
 #clock {
    font-size: 12vmax;
-   /* color: black; */
+   color: white;
 }
 
 /* Matin (6h - 12h) */
 .morning {
-   background-color: blue;
-   color: aqua;
+   /* background-color: blue; */
+   background-image: url(morning.jpg);
+   background-size: cover;
+   /* color: aqua; */
 }
 
 /* Après-midi (12h - 18h) */
 .afternoon {
-   background-color: beige;
-   color: chocolate;
+   /* background-color: beige; */
+   /* color: chocolate; */
+   background-image: url(afternoon.jpg);
+   background-size: cover;
 }
 
 /* Soir (18h - 21h) */
 .evening {
-   background-color: blue;
-   color: cornflowerblue;
+   /* background-color: blue; */
+   /* color: cornflowerblue; */
+   background-image: url(evening.jpg);
+   background-size: cover;
 }
 
 /* Nuit (21h - 6h) */
 .night {
-   background-color: antiquewhite;
-   color: red;
+   /* background-color: antiquewhite; */
+   /* color: red; */
+   background-image: url(night.jpg);
+   background-size: cover;
 }
