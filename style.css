@@ -15,25 +15,29 @@ body {
 
 #clock {
    font-size: 12vmax;
-   color: black;
+   /* color: black; */
 }
 
 /* Matin (6h - 12h) */
 .morning {
-   
+   background-color: blue;
+   color: aqua;
 }
 
 /* Après-midi (12h - 18h) */
 .afternoon {
-   
+   background-color: beige;
+   color: chocolate;
 }
 
 /* Soir (18h - 21h) */
 .evening {
-   
+   background-color: blue;
+   color: cornflowerblue;
 }
 
 /* Nuit (21h - 6h) */
 .night {
-   
+   background-color: antiquewhite;
+   color: red;
 }
